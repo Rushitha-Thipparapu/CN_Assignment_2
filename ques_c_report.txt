@@ -1,0 +1,19 @@
+================================================================================
+PART C: CUSTOM DNS RESOLVER - REPORT
+================================================================================
+
+CONFIGURATION SUMMARY:
+  - Custom DNS Resolver: 10.0.0.5 (dns host)
+  - Cache Size: 1000 entries
+  - Mode: Local static mappings (offline)
+  - Configured Hosts: h1, h2, h3, h4
+
+RESULTS:
+  door2games.com            93.184.216.34        OK    105.15 ms
+  google.com                142.251.43.14        OK    52.21 ms
+  facebook.com              157.240.20.35        OK    41.03 ms
+  github.com                140.82.112.3         OK    51.36 ms
+
+================================================================================
+STATUS: COMPLETE
+================================================================================

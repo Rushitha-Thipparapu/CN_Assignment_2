@@ -1,0 +1,802 @@
+[
+  {
+    "timestamp": "2025-10-28T19:13:13.905955",
+    "domain": "2brightsparks.co.uk",
+    "ip": "FAILED",
+    "latency_ms": 35.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:14.090003"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:14.090068",
+    "domain": "41latitude.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:14.248447"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:14.248516",
+    "domain": "7dfps.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:14.369761"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:14.369824",
+    "domain": "advertos.ru",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:14.438311"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:14.438374",
+    "domain": "afairjudgement.com",
+    "ip": "FAILED",
+    "latency_ms": 31.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:14.496543"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:14.496605",
+    "domain": "afresnohomeinspector.com",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:14.557623"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:14.557694",
+    "domain": "alchemedialtd.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:14.622881"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:14.622955",
+    "domain": "alenpuaca.com",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:14.683322"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:14.683370",
+    "domain": "amorefieldlife.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:14.742310"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:14.742364",
+    "domain": "aqvr.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:14.804573"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:14.804738",
+    "domain": "asadventure.com",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:14.853821"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:14.853867",
+    "domain": "astrumonline.ru",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:14.915264"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:14.915321",
+    "domain": "auqzzx.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:14.979251"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:14.979299",
+    "domain": "australiatradenow.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:15.041225"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:15.041329",
+    "domain": "autofirenze.biz",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:15.108770"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:15.108826",
+    "domain": "b-matrix.com",
+    "ip": "FAILED",
+    "latency_ms": 31.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:15.175347"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:15.175401",
+    "domain": "bikesandtransit.com",
+    "ip": "FAILED",
+    "latency_ms": 31.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:15.237816"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:15.237891",
+    "domain": "blueridgelife.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:15.303296"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:15.303349",
+    "domain": "buynowfromusa.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:15.367686"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:15.367739",
+    "domain": "camcard.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:15.430645"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:15.430834",
+    "domain": "caricsports.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:15.494969"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:15.495022",
+    "domain": "cetsi.fr",
+    "ip": "FAILED",
+    "latency_ms": 31.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:15.557660"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:15.557732",
+    "domain": "chonvn.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:15.621103"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:15.621155",
+    "domain": "chuamatsua.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:15.684976"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:15.685029",
+    "domain": "coutureauchocolat.com",
+    "ip": "FAILED",
+    "latency_ms": 31.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:15.743967"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:15.744041",
+    "domain": "daehepharma.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:15.798334"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:15.798385",
+    "domain": "datepanchang.com",
+    "ip": "FAILED",
+    "latency_ms": 31.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:15.861442"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:15.861514",
+    "domain": "diamondknot.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:15.925189"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:15.925243",
+    "domain": "ditrblog.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:15.989144"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:15.989210",
+    "domain": "dj-producer-j-mbargo.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:16.052684"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:16.052878",
+    "domain": "door2games.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:16.118017"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:16.118087",
+    "domain": "effexdjs.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:16.182148"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:16.182203",
+    "domain": "energybulbs.co.uk",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:16.248105"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:16.248170",
+    "domain": "eugenbotnar.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:16.300073"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:16.300143",
+    "domain": "ex-jw.org",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:16.364933"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:16.365002",
+    "domain": "fini.net",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:16.429967"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:16.430059",
+    "domain": "forpsi.net",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:16.490191"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:16.490241",
+    "domain": "gamemob.com",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:16.548156"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:16.548211",
+    "domain": "gensee.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:16.613855"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:16.613909",
+    "domain": "globalpoliticalspectrum.com",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:16.670820"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:16.670955",
+    "domain": "group14eng.com",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:16.732111"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:16.732168",
+    "domain": "gusbi.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:16.789374"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:16.789426",
+    "domain": "healthnews4you.com",
+    "ip": "FAILED",
+    "latency_ms": 31.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:16.854142"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:16.854195",
+    "domain": "hemcolubricants.com",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:16.902613"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:16.902666",
+    "domain": "hornil.com",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:16.968499"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:16.968558",
+    "domain": "house-sg.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:17.026928"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:17.027002",
+    "domain": "i-butterfly.ru",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:17.073773"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:17.073824",
+    "domain": "iag-inc.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:17.124747"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:17.124813",
+    "domain": "informarexresistere.fr",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:17.174663"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:17.174713",
+    "domain": "interfloracentral.co.uk",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:17.232162"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:17.232321",
+    "domain": "jantv.in",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:17.278783"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:17.278835",
+    "domain": "junio.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:17.328664"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:17.328734",
+    "domain": "kathihill.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:17.376182"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:17.376255",
+    "domain": "kennethehartman.com",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:17.440453"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:17.440524",
+    "domain": "kh.ua",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:17.526656"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:17.526724",
+    "domain": "khsm.ru",
+    "ip": "FAILED",
+    "latency_ms": 31.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:17.616451"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:17.616522",
+    "domain": "linksplash.info",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:17.701930"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:17.701985",
+    "domain": "livelinks.com",
+    "ip": "FAILED",
+    "latency_ms": 31.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:17.782136"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:17.782209",
+    "domain": "localhost.re",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:17.846692"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:17.846761",
+    "domain": "lozo.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:17.923129"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:17.923320",
+    "domain": "luckypuppygames.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:18.012831"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:18.012907",
+    "domain": "memeblender.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:18.075532"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:18.075585",
+    "domain": "mesites.co.za",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:18.132675"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:18.132725",
+    "domain": "michiganbulb.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:18.193545"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:18.193622",
+    "domain": "monsterhomesecuritystore.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:18.270737"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:18.270818",
+    "domain": "mwzip.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:18.320088"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:18.320138",
+    "domain": "mysearch-online.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:18.379131"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:18.379184",
+    "domain": "newstetic.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:18.430869"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:18.430921",
+    "domain": "niceinternetmoney.ru",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:18.481851"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:18.481903",
+    "domain": "o-ov.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:18.548534"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:18.548698",
+    "domain": "ondemandappliancerepair.com",
+    "ip": "FAILED",
+    "latency_ms": 31.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:18.604226"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:18.604279",
+    "domain": "owlcreek.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:18.657499"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:18.657553",
+    "domain": "pbprofile.com",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:18.714330"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:18.714383",
+    "domain": "phi-pe.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:18.773361"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:18.773414",
+    "domain": "pictures-thailand.com",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:18.832409"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:18.832464",
+    "domain": "pieceinch.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:18.895617"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:18.895681",
+    "domain": "portclydegeneralstore.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:18.960077"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:18.960133",
+    "domain": "ppsuika.ac.id",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.017221"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.017289",
+    "domain": "probigbets.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.069054"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.069103",
+    "domain": "progettogiovani.pd.it",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.135683"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.135887",
+    "domain": "radioterminal.ru",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.191946"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.192008",
+    "domain": "reprosystems.ru",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.244757"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.244822",
+    "domain": "retiragroup.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.302266"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.302324",
+    "domain": "rtsab.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.350205"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.350254",
+    "domain": "running-sigi.de",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.400988"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.401034",
+    "domain": "sdccdonline.net",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.449243"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.449289",
+    "domain": "sheltercoveinn.com",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.508752"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.508803",
+    "domain": "shivalikprints.com",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.557516"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.557581",
+    "domain": "shqqaa.com",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.605147"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.605197",
+    "domain": "simternet.com",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.658131"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.658265",
+    "domain": "somode.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.714360"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.714483",
+    "domain": "stunninggirls.net",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.764322"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.764371",
+    "domain": "toaskfuture.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.818509"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.818562",
+    "domain": "tottenhamhk.com",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.879218"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.879270",
+    "domain": "triggerfish.se",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.930160"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.930206",
+    "domain": "tuhafhaberler.com",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:19.976897"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:19.976943",
+    "domain": "uahoy.net",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:20.033416"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:20.033477",
+    "domain": "us.tf",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:20.095997"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:20.096046",
+    "domain": "wrestlingfanssuck.com",
+    "ip": "FAILED",
+    "latency_ms": 23.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:20.151387"
+  },
+  {
+    "timestamp": "2025-10-28T19:13:20.151435",
+    "domain": "zzxu.cn",
+    "ip": "FAILED",
+    "latency_ms": 27.0,
+    "dns_server": "10.0.0.5",
+    "end_time": "2025-10-28T19:13:20.212723"
+  }
+]
